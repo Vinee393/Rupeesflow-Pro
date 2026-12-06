@@ -36,23 +36,7 @@
       "purpose": "maskable"
     }
   ],
-  "screenshots": [
-    {
-      "src": "./screenshot-mobile.png",
-      "sizes": "540x960",
-      "type": "image/png",
-      "form_factor": "narrow",
-      "label": "RupeeFlow Pro Mobile Dashboard &amp; Safe Weekly Allowance"
-    },
-    {
-      "src": "./screenshot-desktop.png",
-      "sizes": "1280x720",
-      "type": "image/png",
-      "form_factor": "wide",
-      "label": "RupeeFlow Pro Desktop Cashflow Waterfall"
-    }
-  ],
-  "shortcuts": [
+    "shortcuts": [
     {
       "name": "Log Expense",
       "short_name": "Add Expense",
@@ -60,7 +44,7 @@
       "url": "./index.html?action=add-expense",
       "icons": [
         {
-          "src": "./icons/icon-192.png",
+          "src": "./icon-192.png",
           "sizes": "192x192"
         }
       ]

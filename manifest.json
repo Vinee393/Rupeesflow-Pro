@@ -60,7 +60,7 @@
       "url": "./index.html?action=add-expense",
       "icons": [
         {
-          "src": "./icons/icon-192.png",
+          "src": "./icon-192.png",
           "sizes": "192x192"
         }
       ]
